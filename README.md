@@ -19,7 +19,8 @@
 └────────────────────────────────────────────────────────────────────┘
 ```
 <div align="center">
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=darknecrocities&theme=4)](https://git-wrapped.com/profiles/darknecrocities?theme=4)
+[![My 2026 GitHub Wrapped]
+  (https://git-wrapped.com/api/github/wrapped-card?username=darknecrocities&theme=4)](https://git-wrapped.com/profiles/darknecrocities?theme=4)
 <br/><br/>
 <br>
 </br>
