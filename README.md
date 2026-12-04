@@ -19,7 +19,7 @@
 └────────────────────────────────────────────────────────────────────┘
 ```
 <div align="center">
-<img src="./ascii-magic-1.png" width="100%" alt="Arron Kian Parejas ASCII Banner" />
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=darknecrocities&theme=4)](https://git-wrapped.com/profiles/darknecrocities?theme=4)
 <br/><br/>
 <br>
 </br>
