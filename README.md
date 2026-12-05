@@ -26,8 +26,6 @@
 </br>
 <br>
 </br>
-<br>
-</br>
 <br/>
 <p align="center">
   <a href="https://arronparejas.dev"><img src="https://img.shields.io/badge/Portfolio-arronparejas.dev-21262D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
