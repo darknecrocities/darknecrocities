@@ -38,7 +38,6 @@
 
 </div>
 ---
-
 ## ❯ 01 // ABOUT ME
 
 ```bash
