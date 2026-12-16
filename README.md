@@ -55,7 +55,6 @@ I am a **Software Engineer**, **AI/ML Engineer**, and **FullStack Engineer** ded
 
 <div align="center">
 
-[![committers.top badge](https://user-badge.committers.top/philippines_public/darknecrocities.svg)](https://user-badge.committers.top/philippines_public/darknecrocities)
 
 <br/><br/>
 
